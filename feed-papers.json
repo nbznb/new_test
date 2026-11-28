@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-11-27T16:19:36.245Z",
+  "generatedAt": "2026-11-28T15:12:48.510Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "publishedAt": "2026-11-27T14:07:33.000Z",
-      "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。"
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "publishedAt": "2026-11-28T14:29:15.000Z",
+      "summary": "这两天转投Gemini的有福了！"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "publishedAt": "2026-11-27T11:18:24.000Z",
-      "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证"
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "publishedAt": "2026-11-28T14:12:50.000Z",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "publishedAt": "2026-11-27T07:39:18.000Z",
-      "summary": "淡泊名利，实至名归🎉"
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "publishedAt": "2026-11-28T12:53:02.000Z",
+      "summary": "这还只是热身"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "publishedAt": "2026-11-27T07:29:10.000Z",
-      "summary": "网页App双端亮出聊天账单"
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
+      "publishedAt": "2026-11-28T12:42:37.000Z",
+      "summary": "六种检查全通过"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "publishedAt": "2026-11-27T07:01:20.000Z",
-      "summary": "地图能随时修，记忆能跨任务用"
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "url": "https://www.qbitai.com/2026/11/513463.html",
+      "publishedAt": "2026-11-28T12:25:48.000Z",
+      "summary": "为了证明黎曼猜想，他已经准备了十几年"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "url": "https://www.qbitai.com/2026/11/513194.html",
-      "publishedAt": "2026-11-27T04:05:56.000Z",
-      "summary": "企业需要有用的 AI"
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "publishedAt": "2026-11-28T05:54:46.000Z",
+      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
     }
   ],
   "stats": {
