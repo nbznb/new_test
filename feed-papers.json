@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-11-28T15:12:48.510Z",
+  "generatedAt": "2026-11-29T15:15:42.571Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "publishedAt": "2026-11-28T14:29:15.000Z",
-      "summary": "这两天转投Gemini的有福了！"
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "summary": ""
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "publishedAt": "2026-11-28T14:12:50.000Z",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "summary": ""
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "url": "https://www.qbitai.com/2026/11/513507.html",
-      "publishedAt": "2026-11-28T12:53:02.000Z",
-      "summary": "这还只是热身"
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "publishedAt": "2026-11-29T04:53:48.000Z",
+      "summary": ""
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "url": "https://www.qbitai.com/2026/11/513484.html",
-      "publishedAt": "2026-11-28T12:42:37.000Z",
-      "summary": "六种检查全通过"
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "publishedAt": "2026-11-29T04:23:23.000Z",
+      "summary": "让安全训练持续获得新的挑战与反馈"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "url": "https://www.qbitai.com/2026/11/513463.html",
-      "publishedAt": "2026-11-28T12:25:48.000Z",
-      "summary": "为了证明黎曼猜想，他已经准备了十几年"
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "publishedAt": "2026-11-29T04:20:03.000Z",
+      "summary": "怕是要被Claude给搅黄了"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "publishedAt": "2026-11-28T05:54:46.000Z",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "publishedAt": "2026-11-29T03:30:12.000Z",
+      "summary": "马斯克：亟需反内鬼机制"
     }
   ],
   "stats": {
