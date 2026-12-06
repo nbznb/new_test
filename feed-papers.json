@@ -1,62 +1,10 @@
 {
-  "generatedAt": "2026-12-05T15:20:05.478Z",
-  "papers": [
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
-      "publishedAt": "2026-12-05T09:22:59.000Z",
-      "summary": "循环放进编码器，真的更有用吗？"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
-      "publishedAt": "2026-12-05T09:19:34.000Z",
-      "summary": "Anthropic公开历代Claude训练底牌"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
-      "publishedAt": "2026-12-05T09:13:19.000Z",
-      "summary": "1999年，Agent就得有记忆了"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "publishedAt": "2026-12-05T09:05:18.000Z",
-      "summary": "两条技术路线，寻找四维空间的反例"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "publishedAt": "2026-12-05T07:43:14.000Z",
-      "summary": "MiniCPM5-15B-A2.5B，了解一下~"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "最新研究：失眠怕不是缺维D了",
-      "url": "https://www.qbitai.com/2026/12/515422.html",
-      "publishedAt": "2026-12-05T05:18:55.000Z",
-      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。"
-    }
-  ],
+  "generatedAt": "2026-12-06T15:23:49.541Z",
+  "papers": [],
   "stats": {
-    "paperItems": 6
-  }
+    "paperItems": 0
+  },
+  "errors": [
+    "papers: QbitAI: fetch failed"
+  ]
 }
