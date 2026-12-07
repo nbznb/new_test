@@ -1,10 +1,62 @@
 {
-  "generatedAt": "2026-12-06T15:23:49.541Z",
-  "papers": [],
+  "generatedAt": "2026-12-07T18:44:27.421Z",
+  "papers": [
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "url": "https://www.qbitai.com/2026/12/515849.html",
+      "publishedAt": "2026-12-07T10:21:18.000Z",
+      "summary": "20万用户验证、覆盖29省招录库"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "url": "https://www.qbitai.com/2026/12/515845.html",
+      "publishedAt": "2026-12-07T09:22:45.000Z",
+      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "url": "https://www.qbitai.com/2026/12/515814.html",
+      "publishedAt": "2026-12-07T08:03:39.000Z",
+      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "url": "https://www.qbitai.com/2026/12/515803.html",
+      "publishedAt": "2026-12-07T07:47:59.000Z",
+      "summary": "算力基础设施发展迎来基于RSI的第三次跃迁"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "就在周三！MEET2027就要来了！",
+      "url": "https://www.qbitai.com/2026/12/515731.html",
+      "publishedAt": "2026-12-07T07:26:50.000Z",
+      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "publishedAt": "2026-12-07T07:21:56.000Z",
+      "summary": "还有福利可以领取"
+    }
+  ],
   "stats": {
-    "paperItems": 0
-  },
-  "errors": [
-    "papers: QbitAI: fetch failed"
-  ]
+    "paperItems": 6
+  }
 }
