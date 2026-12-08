@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-07T18:44:27.421Z",
+  "generatedAt": "2026-12-08T17:50:28.096Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
-      "publishedAt": "2026-12-07T10:21:18.000Z",
-      "summary": "20万用户验证、覆盖29省招录库"
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "publishedAt": "2026-12-08T15:42:49.000Z",
+      "summary": "把中国智算实战经验带向全球"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
-      "publishedAt": "2026-12-07T09:22:45.000Z",
-      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM"
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "publishedAt": "2026-12-08T15:31:18.000Z",
+      "summary": "站到人与AI第一次交换意图的入口"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "url": "https://www.qbitai.com/2026/12/515814.html",
-      "publishedAt": "2026-12-07T08:03:39.000Z",
-      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能"
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "publishedAt": "2026-12-08T10:33:26.000Z",
+      "summary": "就在明天，不见不散！"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "url": "https://www.qbitai.com/2026/12/515803.html",
-      "publishedAt": "2026-12-07T07:47:59.000Z",
-      "summary": "算力基础设施发展迎来基于RSI的第三次跃迁"
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "publishedAt": "2026-12-08T08:12:21.000Z",
+      "summary": "守护从终端到边缘的核心数据资产"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "就在周三！MEET2027就要来了！",
-      "url": "https://www.qbitai.com/2026/12/515731.html",
-      "publishedAt": "2026-12-07T07:26:50.000Z",
-      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！"
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "publishedAt": "2026-12-08T05:59:40.000Z",
+      "summary": "87美元搓出复杂3D大作"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://www.qbitai.com/2026/12/515753.html",
-      "publishedAt": "2026-12-07T07:21:56.000Z",
-      "summary": "还有福利可以领取"
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "publishedAt": "2026-12-08T02:58:28.000Z",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
     }
   ],
   "stats": {
