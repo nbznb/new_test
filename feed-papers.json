@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-08T17:50:28.096Z",
+  "generatedAt": "2026-12-09T20:10:34.460Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
-      "publishedAt": "2026-12-08T15:42:49.000Z",
-      "summary": "把中国智算实战经验带向全球"
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
+      "publishedAt": "2026-12-09T15:49:30.000Z",
+      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-      "url": "https://www.qbitai.com/2026/12/516032.html",
-      "publishedAt": "2026-12-08T15:31:18.000Z",
-      "summary": "站到人与AI第一次交换意图的入口"
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "publishedAt": "2026-12-09T15:22:15.000Z",
+      "summary": "白菜价满血MiniMax H3"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "倒计时1天！明天一起MEET2027！",
-      "url": "https://www.qbitai.com/2026/12/515992.html",
-      "publishedAt": "2026-12-08T10:33:26.000Z",
-      "summary": "就在明天，不见不散！"
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516191.html",
+      "publishedAt": "2026-12-09T10:24:25.000Z",
+      "summary": "技术闭环始终取决于核心业务场景。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "url": "https://www.qbitai.com/2026/12/515980.html",
-      "publishedAt": "2026-12-08T08:12:21.000Z",
-      "summary": "守护从终端到边缘的核心数据资产"
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "url": "https://www.qbitai.com/2026/12/516185.html",
+      "publishedAt": "2026-12-09T10:02:40.000Z",
+      "summary": "构建智能的前沿，以及用智能去构建的前沿"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "url": "https://www.qbitai.com/2026/12/515954.html",
-      "publishedAt": "2026-12-08T05:59:40.000Z",
-      "summary": "87美元搓出复杂3D大作"
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "publishedAt": "2026-12-09T09:56:30.000Z",
+      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "publishedAt": "2026-12-08T02:58:28.000Z",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publishedAt": "2026-12-09T09:03:07.000Z",
+      "summary": "全球大模型代码能力强弱分化明显"
     }
   ],
   "stats": {
