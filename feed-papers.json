@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-09T20:10:34.460Z",
+  "generatedAt": "2026-12-10T22:07:24.515Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "publishedAt": "2026-12-09T15:49:30.000Z",
-      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
+      "publishedAt": "2026-12-10T10:39:10.000Z",
+      "summary": "激辩Agent时代"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "publishedAt": "2026-12-09T15:22:15.000Z",
-      "summary": "白菜价满血MiniMax H3"
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "publishedAt": "2026-12-10T09:09:23.000Z",
+      "summary": "奖金和新股票也暂停了"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516191.html",
-      "publishedAt": "2026-12-09T10:24:25.000Z",
-      "summary": "技术闭环始终取决于核心业务场景。"
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "publishedAt": "2026-12-10T08:54:39.000Z",
+      "summary": "触觉训练数据暴涨近10倍"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "url": "https://www.qbitai.com/2026/12/516185.html",
-      "publishedAt": "2026-12-09T10:02:40.000Z",
-      "summary": "构建智能的前沿，以及用智能去构建的前沿"
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "publishedAt": "2026-12-10T07:23:45.000Z",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "url": "https://www.qbitai.com/2026/12/516163.html",
-      "publishedAt": "2026-12-09T09:56:30.000Z",
-      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "publishedAt": "2026-12-10T07:10:13.000Z",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "publishedAt": "2026-12-09T09:03:07.000Z",
-      "summary": "全球大模型代码能力强弱分化明显"
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "url": "https://www.qbitai.com/2026/12/516318.html",
+      "publishedAt": "2026-12-10T06:13:21.000Z",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
     }
   ],
   "stats": {
