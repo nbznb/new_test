@@ -1,62 +1,44 @@
 {
-  "generatedAt": "2026-12-11T23:00:20.808Z",
+  "generatedAt": "2026-12-12T21:45:18.202Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "publishedAt": "2026-12-11T14:12:47.000Z",
-      "summary": "两款语音模型，一并放送"
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publishedAt": "2026-12-12T06:51:10.000Z",
+      "summary": "纯代码Coding出有声视频"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "publishedAt": "2026-12-11T13:53:48.000Z",
-      "summary": "SenseNova Realita"
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publishedAt": "2026-12-12T04:21:43.000Z",
+      "summary": "机器人必须及时应对变化"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "publishedAt": "2026-12-11T10:59:39.000Z",
-      "summary": "“部分前沿研究能力超出预期”"
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "publishedAt": "2026-12-12T02:52:20.000Z",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "publishedAt": "2026-12-11T08:36:54.000Z",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "publishedAt": "2026-12-11T08:31:46.000Z",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "sourceSubtype": "general",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "url": "https://www.qbitai.com/2026/12/516523.html",
-      "publishedAt": "2026-12-11T05:29:48.000Z",
-      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publishedAt": "2026-12-12T02:40:24.000Z",
+      "summary": "把自家生态整闭环了…"
     }
   ],
   "stats": {
-    "paperItems": 6
+    "paperItems": 4
   }
 }
