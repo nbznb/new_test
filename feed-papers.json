@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-13T21:02:12.040Z",
+  "generatedAt": "2026-12-15T00:53:35.369Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "url": "https://www.qbitai.com/2026/12/516918.html",
-      "publishedAt": "2026-12-13T14:40:54.000Z",
-      "summary": "如何组织智能成为关键命题"
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "publishedAt": "2026-12-14T08:29:25.000Z",
+      "summary": "调库侠的尽头是手搓算子"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516805.html",
-      "publishedAt": "2026-12-13T14:35:32.000Z",
-      "summary": "量子计算将以“双指数规律”增长"
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "publishedAt": "2026-12-14T07:38:20.000Z",
+      "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516849.html",
-      "publishedAt": "2026-12-13T06:52:53.000Z",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。"
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "publishedAt": "2026-12-14T07:28:29.000Z",
+      "summary": "“智效比”是模型落地的关键"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "url": "https://www.qbitai.com/2026/12/516837.html",
-      "publishedAt": "2026-12-13T06:30:06.000Z",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。"
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "publishedAt": "2026-12-14T07:27:50.000Z",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516815.html",
-      "publishedAt": "2026-12-13T04:00:17.000Z",
-      "summary": "“AI时代的奈飞正在冉冉升起”"
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "publishedAt": "2026-12-14T07:20:58.000Z",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-      "url": "https://www.qbitai.com/2026/12/516751.html",
-      "publishedAt": "2026-12-13T03:54:26.000Z",
-      "summary": "数学家已验证"
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "publishedAt": "2026-12-14T07:10:12.000Z",
+      "summary": "Infra要从GPU Maxxing转向Token Maxxing"
     }
   ],
   "stats": {
