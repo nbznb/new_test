@@ -1,44 +1,62 @@
 {
-  "generatedAt": "2026-12-16T16:50:10.507Z",
+  "generatedAt": "2026-12-17T12:35:18.838Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "url": "https://www.qbitai.com/2026/12/517316.html",
-      "publishedAt": "2026-12-15T07:36:40.000Z",
-      "summary": "刚官宣超亿元融资就交卷"
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "publishedAt": "2026-12-16T10:43:47.000Z",
+      "summary": "用上了5年前的芯片"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "url": "https://www.qbitai.com/2026/12/517305.html",
-      "publishedAt": "2026-12-15T05:58:57.000Z",
-      "summary": "给出AI走出手机的新方向"
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "publishedAt": "2026-12-16T10:42:32.000Z",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "url": "https://www.qbitai.com/2026/12/517293.html",
-      "publishedAt": "2026-12-15T04:17:01.000Z",
-      "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系"
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "publishedAt": "2026-12-16T09:43:28.000Z",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "url": "https://www.qbitai.com/2026/12/517263.html",
-      "publishedAt": "2026-12-15T01:58:15.000Z",
-      "summary": "AI动作戏迈入专业影视级"
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "publishedAt": "2026-12-16T07:33:27.000Z",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "publishedAt": "2026-12-16T07:17:20.000Z",
+      "summary": "多场景交互AI硬件解决方案发布"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "publishedAt": "2026-12-16T01:45:06.000Z",
+      "summary": "怎么开的？没准你也能自己搓一个"
     }
   ],
   "stats": {
-    "paperItems": 4
+    "paperItems": 6
   }
 }
