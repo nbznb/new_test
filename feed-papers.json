@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-17T12:35:18.838Z",
+  "generatedAt": "2026-12-18T12:11:08.466Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "publishedAt": "2026-12-16T10:43:47.000Z",
-      "summary": "用上了5年前的芯片"
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "publishedAt": "2026-12-17T11:50:19.000Z",
+      "summary": "跨本体跨任务零样本泛化"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "publishedAt": "2026-12-16T10:42:32.000Z",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱"
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "publishedAt": "2026-12-17T11:48:44.000Z",
+      "summary": "24小时AI自主科研系统，完全开源"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "url": "https://www.qbitai.com/2026/12/517538.html",
-      "publishedAt": "2026-12-16T09:43:28.000Z",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "publishedAt": "2026-12-17T10:54:26.000Z",
+      "summary": "国产算力生态迎来新变量"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "url": "https://www.qbitai.com/2026/12/517531.html",
-      "publishedAt": "2026-12-16T07:33:27.000Z",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1"
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "publishedAt": "2026-12-17T10:00:11.000Z",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "url": "https://www.qbitai.com/2026/12/517527.html",
-      "publishedAt": "2026-12-16T07:17:20.000Z",
-      "summary": "多场景交互AI硬件解决方案发布"
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "publishedAt": "2026-12-17T09:49:46.000Z",
+      "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "url": "https://www.qbitai.com/2026/12/517519.html",
-      "publishedAt": "2026-12-16T01:45:06.000Z",
-      "summary": "怎么开的？没准你也能自己搓一个"
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "publishedAt": "2026-12-17T09:34:39.000Z",
+      "summary": ""
     }
   ],
   "stats": {
