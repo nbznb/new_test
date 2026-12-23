@@ -1,10 +1,62 @@
 {
-  "generatedAt": "2026-12-22T13:40:47.867Z",
-  "papers": [],
+  "generatedAt": "2026-12-23T13:18:08.931Z",
+  "papers": [
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "publishedAt": "2026-12-23T10:32:35.000Z",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "publishedAt": "2026-12-23T06:35:16.000Z",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "publishedAt": "2026-12-23T05:52:33.000Z",
+      "summary": "李开复2027最新AI认知分享。"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "publishedAt": "2026-12-23T05:39:19.000Z",
+      "summary": ""
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "publishedAt": "2026-12-23T05:21:23.000Z",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "publishedAt": "2026-12-23T04:53:46.000Z",
+      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。"
+    }
+  ],
   "stats": {
-    "paperItems": 0
-  },
-  "errors": [
-    "papers: QbitAI: fetch failed"
-  ]
+    "paperItems": 6
+  }
 }
