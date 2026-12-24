@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-23T13:18:08.931Z",
+  "generatedAt": "2026-12-24T13:27:53.413Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "url": "https://www.qbitai.com/2026/12/519067.html",
-      "publishedAt": "2026-12-23T10:32:35.000Z",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "publishedAt": "2026-12-24T10:35:52.000Z",
+      "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "url": "https://www.qbitai.com/2026/12/519046.html",
-      "publishedAt": "2026-12-23T06:35:16.000Z",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "publishedAt": "2026-12-24T09:46:28.000Z",
+      "summary": "亮出中国版“AI联合科学家”"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-      "url": "https://www.qbitai.com/2026/12/519021.html",
-      "publishedAt": "2026-12-23T05:52:33.000Z",
-      "summary": "李开复2027最新AI认知分享。"
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "publishedAt": "2026-12-24T09:07:01.000Z",
+      "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "url": "https://www.qbitai.com/2026/12/518985.html",
-      "publishedAt": "2026-12-23T05:39:19.000Z",
-      "summary": ""
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "url": "https://www.qbitai.com/2026/12/519293.html",
+      "publishedAt": "2026-12-24T08:09:12.000Z",
+      "summary": "售价20万元一台"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "url": "https://www.qbitai.com/2026/12/518952.html",
-      "publishedAt": "2026-12-23T05:21:23.000Z",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+      "title": "Claude Code之父自曝已告别命令行",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "publishedAt": "2026-12-24T07:39:15.000Z",
+      "summary": "95%任务在云端运行"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "url": "https://www.qbitai.com/2026/12/518946.html",
-      "publishedAt": "2026-12-23T04:53:46.000Z",
-      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。"
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "publishedAt": "2026-12-24T06:59:29.000Z",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。"
     }
   ],
   "stats": {
