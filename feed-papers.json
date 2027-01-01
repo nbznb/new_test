@@ -1,35 +1,62 @@
 {
-  "generatedAt": "2026-12-31T14:01:13.539Z",
+  "generatedAt": "2027-01-01T14:40:52.378Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "publishedAt": "2026-12-31T03:41:23.000Z",
-      "summary": ""
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "publishedAt": "2026-12-31T08:16:03.000Z",
+      "summary": "模型能力用于新的行业作业任务"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "publishedAt": "2026-12-31T03:16:53.000Z",
-      "summary": "让前沿模型真正服务于生产"
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "publishedAt": "2026-12-31T08:08:17.000Z",
+      "summary": "「我们真是一群弱智。」"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
       "sourceSubtype": "general",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
-      "publishedAt": "2026-12-30T13:32:06.000Z",
-      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减"
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "publishedAt": "2026-12-31T07:51:19.000Z",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "publishedAt": "2026-12-31T07:40:32.000Z",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "publishedAt": "2026-12-31T06:30:02.000Z",
+      "summary": "连10后都进命题组了"
+    },
+    {
+      "source": "papers",
+      "sourceName": "QbitAI",
+      "sourceSubtype": "general",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "publishedAt": "2026-12-31T05:28:39.000Z",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
     }
   ],
   "stats": {
-    "paperItems": 3
+    "paperItems": 6
   }
 }
